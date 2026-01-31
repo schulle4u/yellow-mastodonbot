@@ -1,8 +1,6 @@
-<p align="right"><a href="readme-de.md">Deutsch</a> &nbsp; <a href="readme.md">English</a></p>
-
 # Mastodonbot 0.9.2
 
-Neue Seiten automatisch auf Mastodon veröffentlichen.
+Neue Seiten automatisch auf Mastodon veröffentlichen. Entwickelt von Steffen Schultz.
 
 
 ## Wie man eine Erweiterung installiert
@@ -47,6 +45,4 @@ Die folgenden Platzhalter können in der Beitragsvorlage verwendet werden:
 
 Diese Erweiterung verwendet [MastodonBotPHP](https://github.com/eleirbag89/mastodonbotphp) von Gabriele Grillo. Vielen Dank für die Bibliothek! 
 
-## Entwickler
-
-Steffen Schultz. [Hilfe finden](https://datenstrom.se/de/yellow/help/).
+Hast du Fragen? [Hilfe finden](https://datenstrom.se/de/yellow/help/).

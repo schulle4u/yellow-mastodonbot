@@ -1,8 +1,6 @@
-<p align="right"><a href="readme-de.md">Deutsch</a> &nbsp; <a href="readme.md">English</a></p>
-
 # Mastodonbot 0.9.2
 
-Automatically publish new pages on Mastodon.
+Automatically publish new pages on Mastodon. Developed by Steffen Schultz.
 
 
 ## How to install an extension
@@ -47,6 +45,4 @@ The following placeholders are supported in the post template:
 
 This extension uses [MastodonBotPHP](https://github.com/eleirbag89/mastodonbotphp) by Gabriele Grillo. Thank you for the library! 
 
-## Developer
-
-Steffen Schultz. [Get help](https://datenstrom.se/yellow/help/).
+Do you have questions? [Get help](https://datenstrom.se/yellow/help/).
