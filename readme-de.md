@@ -1,4 +1,4 @@
-# Mastodonbot 0.9.2
+# Mastodonbot 1.0.0
 
 Neue Seiten automatisch auf Mastodon veröffentlichen. Entwickelt von Steffen Schultz.
 
@@ -44,5 +44,3 @@ Die folgenden Platzhalter können in der Beitragsvorlage verwendet werden:
 ## Danksagung
 
 Diese Erweiterung verwendet [MastodonBotPHP](https://github.com/eleirbag89/mastodonbotphp) von Gabriele Grillo. Vielen Dank für die Bibliothek! 
-
-Hast du Fragen? [Hilfe finden](https://datenstrom.se/de/yellow/help/).

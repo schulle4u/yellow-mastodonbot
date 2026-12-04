@@ -2,7 +2,7 @@
 // Mastodonbot extension, https://github.com/schulle4u/yellow-mastodonbot
 
 class YellowMastodonbot {
-    const VERSION = "0.9.2";
+    const VERSION = "1.0.0";
     public $yellow;         // access to API
     
     // Handle initialisation

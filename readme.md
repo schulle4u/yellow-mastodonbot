@@ -1,4 +1,4 @@
-# Mastodonbot 0.9.2
+# Mastodonbot 1.0.0
 
 Automatically publish new pages on Mastodon. Developed by Steffen Schultz.
 
@@ -44,5 +44,3 @@ The following placeholders are supported in the post template:
 ## Acknowledgements
 
 This extension uses [MastodonBotPHP](https://github.com/eleirbag89/mastodonbotphp) by Gabriele Grillo. Thank you for the library! 
-
-Do you have questions? [Get help](https://datenstrom.se/yellow/help/).
